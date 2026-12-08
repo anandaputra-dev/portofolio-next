@@ -1,32 +1,32 @@
 import Hero from "@/components/Hero";
 import SkillCard from "@/components/SkillCard";
 const skills = [
-{ nama: "HTML", level: "Menengah" },
-{ nama: "CSS", level: "Menengah" },
-{ nama: "Git dan GitHub", level: "Dasar" },
-{ nama: "Desain poster dengan Canva", level: "Mahir" },
-{ nama: "JavaScript", level: "Dasar" },
+    { nama: "HTML", level: "Menengah" },
+    { nama: "CSS", level: "Menengah" },
+    { nama: "Git dan GitHub", level: "Dasar" },
+    { nama: "Desain poster dengan Canva", level: "Mahir" },
+    { nama: "JavaScript", level: "Dasar" },
 ];
 export default function Home() {
-return (
-<main className="mx-auto max-w-5xl px-4 py-10">
-<Hero
-nama="Ananda Putra"
-tagline="Siswa kelas XI-RPLA SMK PGRI 3 MALANG, calon Junior Web Developer di
+    return (
+        <main className="mx-auto max-w-5xl px-4 py-10">
+            <Hero
+                nama="Ananda Putra"
+                tagline="Siswa kelas XI-RPLA SMK PGRI 3 MALANG, calon Junior Web Developer di
 Kelas Industri UBIG."
-/>
-<section className="mt-10">
+            />
+            <section className="mt-10">
 
-<h2 className="mb-4 text-2xl font-bold text-
+                <h2 className="mb-4 text-2xl font-bold text-
 utama">Keahlian</h2>
 
-<div className="grid gap-4 md:grid-cols-3">
-{skills.map((skill) => (
-<SkillCard key={skill.nama} nama={skill.nama}
-level={skill.level} />
-))}
-</div>
-</section>
-</main>
-);
+                <div className="grid gap-4 md:grid-cols-3">
+                    {skills.map((skill) => (
+                        <SkillCard key={skill.nama} nama={skill.nama}
+                            level={skill.level} />
+                    ))}
+                </div>
+            </section>
+        </main>
+    );
 }
