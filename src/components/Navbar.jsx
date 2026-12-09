@@ -3,7 +3,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-
+import TombolTema from "@/components/TombolTema";
 export default function Navbar() {
     const pathname = usePathname();
 
@@ -38,7 +38,7 @@ export default function Navbar() {
                         </li>
                     ))}
                 </ul>
-
+                <TombolTema />
             </nav>
         </header>
     );
