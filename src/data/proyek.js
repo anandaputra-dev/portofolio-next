@@ -31,7 +31,7 @@ export const proyek = [
         slug: "tabel-jadwal",
         judul: "Tabel Jadwal Belajar",
         kategori: "HTML",
-        minggu: "Minggu 02",
+        minggu: "Minggu 03",
         gambar: "/proyek/images1.jpg",
         deskripsi: "Jadwal belajar mingguan dengan thead dan tbody.",
 
@@ -59,7 +59,7 @@ export const proyek = [
         slug: "kalkulator-nilai",
         judul: "Kalkulator Nilai Rapor",
         kategori: "JavaScript",
-        minggu: "Minggu 06",
+        minggu: "Minggu 05",
         gambar: "/proyek/images1.jpg",
         deskripsi: "Rata-rata dan predikat nilai dengan fungsi JavaScript.",
 
